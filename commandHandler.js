@@ -1,5 +1,3 @@
-
-
 let commands = [];
 
 const tabCmds = [];
@@ -19,7 +17,6 @@ const evt = {
     },
 };
 
-
 const randomEmojis = [
     "😊", "😎", "🔥", "⭐", "💫", "✨", "🌟", "💥", "🚀", "🎯",
     "💯", "❤️", "💕", "💖", "💝", "🎉", "🎊", "🏆", "👑", "💎",
@@ -33,18 +30,17 @@ const randomEmojis = [
     "🍕", "🍔", "🍟", "🌭", "🍿", "🧁", "🎂", "🍰", "🍦", "🍩"
 ];
 
-
 function getRandomEmoji() {
-
     return randomEmojis[Math.floor(Math.random() * randomEmojis.length)];
 }
 
-
-function keith(obj, functions) {
+// 𓈆 𝟎% CᎾᎠᎬ BᏒᎬᎪᏦᎬᏒ - Command Handler
+// OLD NAME: keith() - REMOVED
+// NEW NAME: codebreaker()
+function codebreaker(obj, functions) {
     let infoComs = obj;
 
     if (!obj.category) infoComs.category = "General";
-
 
     if (!obj.react) infoComs.react = getRandomEmoji();
 
@@ -62,6 +58,9 @@ function keith(obj, functions) {
     return infoComs;
 }
 
-module.exports = { keith, commands, evt, getRandomEmoji };
+// Keep old name as alias so old commands don't break, but they now use codebreaker
+const keith = codebreaker;
+
+module.exports = { codebreaker, keith, commands, evt, getRandomEmoji };
 
 evt.commands = commands;
