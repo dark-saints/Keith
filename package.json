@@ -1,21 +1,22 @@
 {
-  "name": "KEITH-MD",
+  "name": "0-code-breaker",
   "version": "4.0.0",
-  "description": "",
+  "description": "𓈆 𝟎% CᎾᎠᎬ BᏒᎬᎪᏦᎬᏒ - WhatsApp Bot by Developer 254794648028",
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "s": "node index.js",
     "start": "node index.js",
-    "keith": "pm2 start index.js --attach --max-memory-restart 490M",
+    "codebreaker": "pm2 start index.js --attach --max-memory-restart 490M",
     "c": "tsc"
   },
   "keywords": [
-    "keith-md",
-    "keithkeizzah"
+    "0-code-breaker",
+    "code-breaker",
+    "0percent-code-breaker"
   ],
-  "author": "keithkeizzah",
+  "author": "254794648028",
   "license": "ISC",
   "dependencies": {
     "@whiskeysockets/baileys": "npm:keithbaileys",
