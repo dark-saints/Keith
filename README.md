@@ -1,64 +1,48 @@
-<h1 align="center">KEITH-MD</h1>
+<h1 align="center">𓈆 𝟎% CᎾᎠᎬ BᏒᎬᎪᏦᎬᏒ</h1>
 
 <div style="text-align: center;">
-  <a href="https://apiskeith.top">
-    <img src="https://i.ibb.co/PsZnb9NH/0d81ac6b1fb1.jpg" alt="01" border="0" /></a>
+  <img src="https://i.ibb.co/PsZnb9NH/0d81ac6b1fb1.jpg" alt="CODE BREAKER" border="0" />
   <hr style="margin-top: 20px; margin-bottom: 20px;"/>
 </div>
 
 <table align="center" cellpadding="10" border="1">
   <tr>
     <td align="center">
-      <b>FORK</b><br>
-      Fork the repository to customize and use the bot for your needs.
+      <b>DEVELOPER</b><br>
+      Bot by Developer 254794648028
       <br><br>
-      <a href="https://github.com/kkeizza/Keith/fork">
-        <img src="https://img.shields.io/badge/FORK-this%20repo-purple" alt="FORK ALPHA" width="150">
+      <a href="https://wa.me/254794648028">
+        <img src="https://img.shields.io/badge/Contact-Developer-green" alt="Developer" width="150">
       </a>
     </td>
     <td align="center">
       <b>SESSION</b><br>
-      Link your session ID to start using the bot. Follow steps if issues arise.
+      Link your session ID to start using the bot.
       <br><br>
-      <a href="https://keithsite.lol/keithpair">
-        <img src="https://img.shields.io/badge/Pair%20session%20code-white" alt="𝐏𝐚𝐢𝐫%20𝐬𝐞𝐬𝐬𝐢𝐨𝐧%20𝐜𝐨𝐝𝐞" width="300">
+      <a href="https://wa.me/254794648028?text=Hi%20I%20need%20session%20for%20CODE%20BREAKER">
+        <img src="https://img.shields.io/badge/Get%20Session%20Code-white" alt="Get Session" width="300">
       </a>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <b>download zip</b><br>
-      Download latest Keith md zip.
+      <b>OWNER</b><br>
+      Owner sets his own number in set.env
       <br><br>
-      <a href="https://github.com/kkeizza/Keith/archive/refs/heads/main.zip">
-        <img src="https://img.shields.io/badge/Download-ZIP-blue" alt="Download zip" width="200">
-      </a>
+      <img src="https://img.shields.io/badge/Owner-Settings-blue" alt="Owner" width="200">
     </td>
     <td align="center">
       <b>DEPLOY</b><br>
-      Deploy the bot to your server or platform of choice using the button below.
+      Deploy the bot to your server.
       <br><br>
-      <a href="https://keithsite.lol/heroku">
-        <img src="https://www.herokucdn.com/deploy/button.svg" alt="Deploy to Heroku">
-      </a>
-    </td>
-  </tr>
-  <!-- New row for Keith Hosting -->
-  <tr>
-    <td colspan="2" align="center">
-      <b>KEITH HOSTING</b><br>
-      Host your bot on Keith's official hosting platform.
-      <br><br>
-      <a href="https://hosting.keithsite.lol">
-        <img src="https://img.shields.io/badge/Host%20Now-hosting.keithsite.lol-brightgreen" alt="Keith Hosting" width="300">
-      </a>
+      <img src="https://img.shields.io/badge/Deploy-Yourself-purple" alt="Deploy" width="200">
     </td>
   </tr>
 </table>
 
 ---
 
-## Keith-MD Architecture & Data Flow
+## 𓈆 𝟎% CᎾᎠᎬ BᏒᎬᎪᏦᎬᏒ Architecture & Data Flow
 
 ```mermaid
 flowchart TD
@@ -80,9 +64,9 @@ flowchart TD
     G -->|Blocked or warned| H["Moderation\ndelete, warn, kick, notify"]
     G -->|Command| I["Prefix and argument parser"]
     G -->|Normal message| J["Automatic feature handlers"]
-    G -->|Chatbot trigger| K["Text-only Keith chatbot"]
+    G -->|Chatbot trigger| K["Text-only Code Breaker chatbot"]
 
-    I --> L["commandHandler.js\nCmds/*.js plugin dispatcher"]
+    I --> L["CommandsHandler.js\nCmds/*.js plugin dispatcher"]
     L --> M["Command execution\nowner, sudo, admin, group checks"]
 
     J --> N["Auto features\nread, presence, react, greet\nautobio, status, active users"]
@@ -106,4 +90,3 @@ flowchart TD
 
     T --> U["Encrypted message delivery\nreplies, presence, reactions\nand group actions"]
     U --> A
-```
