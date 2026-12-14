@@ -19,7 +19,7 @@
   "author": "254794648028",
   "license": "ISC",
   "dependencies": {
-    "@whiskeysockets/baileys": "npm:keithbaileys",
+    "@whiskeysockets/baileys": "^6.7.0",
     "axios": "^1.2.5",
     "gifted-btns": "latest",
     "adm-zip": "latest",
