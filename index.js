@@ -1,12 +1,10 @@
 'use strict';
-// 𓈆 𝟎% CᎾᎠᎬ BᏒᎬᎪᏦᎬᏒ - CLEAN INDEX
+// 𓈆 𝟎% CᎾᎠᎬ BᏒᎬᎪᏦᎬᏒ - CLEAN INDEX v4.0.0
 // Developer: 254794648028
-// REMOVED: NO fetchKeithUrl, NO eval, NO verifyJid, NO Channel JID, NO Repo
+// Hacker Edition | No fetch | No eval | No JID | No Repo
 
 const { default: makeWASocket, useMultiFileAuthState, DisconnectReason } = require('@whiskeysockets/baileys');
 const pino = require('pino');
-const fs = require('fs');
-const path = require('path');
 const settings = require('./settings');
 
 async function startBot() {
@@ -28,8 +26,8 @@ async function startBot() {
       console.log('Connection closed, reconnecting:', shouldReconnect);
       if (shouldReconnect) startBot();
     } else if (connection === 'open') {
-      console.log(`✅ ${settings.botBotname} ONLINE - Developer: 254794648028`);
-      console.log(`✅ No JID Check - Bot Runs Smoothly`);
+      console.log(`✅ ${settings.botBotname} ONLINE`);
+      console.log(`✅ Dev: 254794648028 | No JID Check`);
     }
   });
 
@@ -44,24 +42,30 @@ async function startBot() {
     const command = text.slice(prefix.length).trim().split(' ')[0].toLowerCase();
     const from = m.key.remoteJid;
 
-    // REPO COMMAND - REMOVED, REPLACED WITH DEVELOPER CONTACT
+    // REPO - REPLACED
     if (command === 'repo' || command === 'script' || command === 'sc') {
       await sock.sendMessage(from, { text: settings.repoMessage });
       return;
     }
 
-    // MENU COMMAND EXAMPLE
+    // MENU - HACKER STYLE
     if (command === 'menu' || command === 'help') {
+      const menuText = `┌─── 𓈆 𝟎% CᎾᎠᎬ BᏒᎬᎪᏦᎬᏒ ───┐
+│ > SYSTEM ONLINE_
+│ > Dev: 254794648028
+│ > Owner: ${settings.botAuthor}
+│ > Prefix: ${prefix}
+│ > Mode: ${settings.botMode}
+└──────────────────┘
+
+> Type ${prefix}menu for commands
+> No Repo. No JID. No Limits.`;
       await sock.sendMessage(from, { 
-        text: `*${settings.botBotname}*\n\nOwner: ${settings.botAuthor}\nDeveloper: wa.me/254794648028\nPrefix: ${prefix}\nMode: ${settings.botMode}\n\nType ${prefix}menu for commands`,
         image: { url: settings.botUrl },
-        caption: settings.botBotname
+        caption: menuText
       });
       return;
     }
-
-    // Load other commands from commands folder if exists
-    // Your other command files go in ./commands/
   });
 }
 
